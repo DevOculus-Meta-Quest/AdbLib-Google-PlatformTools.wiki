@@ -1,6 +1,4 @@
-#### Installation
 
-```
 # Installation
 
 ## Building with Bazel
@@ -70,4 +68,4 @@ dependencies {
 ```
 
 Replace `v1.0.0` with the latest version tag of the library.
-```
+
