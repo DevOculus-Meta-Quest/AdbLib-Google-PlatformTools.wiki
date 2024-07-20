@@ -1,6 +1,4 @@
-#### Usage Examples
 
-```
 # Usage Examples
 
 ## Example 1: Tracking Devices
@@ -149,4 +147,4 @@ fun main() {
     val result = pairAndConnect(session, ipAddress, pairingPort, pairingCode)
     println(result)
 }
-```
+
